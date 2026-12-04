@@ -4,7 +4,7 @@
 
 <h1 align="center">Darkstar</h1>
 
-<p align="center"><b>Harness the Singularity</b><br>Version 4.0.1</p>
+<p align="center"><b>Harness the Singularity</b><br></p>
 
 ---
 
